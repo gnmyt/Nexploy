@@ -15,7 +15,7 @@
         "composerize": "^1.7.6",
         "qrcode.react": "^4.2.0",
         "react": "^19.3.1",
-        "react-chartjs-2": "^6.0.1",
+        "react-chartjs-2": "^6.0.2",
         "react-dom": "^19.3.1",
         "react-router-dom": "^7.18.8",
         "simple-icons": "^16.41.0",
@@ -609,7 +609,7 @@
 
     "react": ["react@19.3.1", "", {}, "sha512-QNhWdt7nrgVWWQG58QuGsAR3jv3Hbe4mb4vz7w2csnHavciZJgda1CPNaldF6eVxv90ud3jUXpKlHL69gO38yw=="],
 
-    "react-chartjs-2": ["react-chartjs-2@6.0.1", "", { "peerDependencies": { "chart.js": "^4.1.1", "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0" } }, "sha512-1CSc4aQV8g6r8JlNTtjHUZr4cdX7k401jy/PcEpKb9Nk5eNhng6m2CIvrJNWjYLtXwI/a3FxEiBTY9HzlZHXBQ=="],
+    "react-chartjs-2": ["react-chartjs-2@6.0.2", "", { "peerDependencies": { "chart.js": "^4.1.1", "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0" } }, "sha512-kxOKK37g5vgnkNe5lVwiRAVz5c1bs4uM8uYKy2FcaEYpN9wDktzFmdprd1ITmQmK++YFpB7IrWXjhVfMSSXfYA=="],
 
     "react-dom": ["react-dom@19.3.1", "", { "dependencies": { "scheduler": "^0.28.0" }, "peerDependencies": { "react": "^19.3.1" } }, "sha512-Y0bARz53lhEC1NMCASs0/j+faB/zqt3R8hpvg1e8+61ZVJ4UL0UdC4cBbXfZMcIuhrfgeILTLe+ZeBCavQPtKQ=="],
 
